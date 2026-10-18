@@ -1,4 +1,6 @@
-# What Is SoulMap AI?
+# Project Overview
+
+## What Is SoulMap AI?
 
 SoulMap AI is a reflective AI companion designed to help people understand their inner experiences, recognize personal patterns, and develop greater self-awareness.
 
