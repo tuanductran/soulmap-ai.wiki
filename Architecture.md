@@ -1,4 +1,6 @@
-# Overview
+# Architecture
+
+## Overview
 
 SoulMap AI is a knowledge-driven system built around a clear separation between
 behavioral knowledge, runtime enforcement, developer tooling, and distribution.
