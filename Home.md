@@ -49,6 +49,36 @@ Find setup instructions and usage guidance before integrating SoulMap into your 
 
 ---
 
+## Explore the Wiki
+
+### Project and Doctrine
+
+[Project Overview](Project-Overview) · [Core Principles](Core-Principles) · [Glossary](Glossary)
+
+### Architecture
+
+[Architecture](Architecture) · [Knowledge Architecture](Knowledge-Architecture) · [Runtime Flow](Runtime-Flow) · [Library vs Framework](Library-vs-Framework) · [Repository Structure](Repository-Structure)
+
+### Safety and Validation
+
+[Safety and Boundaries](Safety-%26-Boundaries) · [Safety Testing](Safety-Testing) · [Testing and Evaluation](Testing-and-Evaluation)
+
+### Development and Contribution
+
+[Development Guide](Development-Guide) · [Knowledge Authoring Guide](Knowledge-Authoring-Guide) · [Contribution Guide](Contribution-Guide) · [Build and Distribution](Build-and-Distribution)
+
+### Platform Setup
+
+- [ChatGPT conversation upload](Import-SoulMap-AI-into-ChatGPT)
+- [ChatGPT Custom GPT setup](https://github.com/tuanductran/soulmap-ai/blob/main/docs/integrations/README.md#chatgpt-custom-gpt)
+- [Gemini Gems setup](https://github.com/tuanductran/soulmap-ai/blob/main/docs/integrations/README.md#gemini-gems)
+- [Poe bot setup](https://github.com/tuanductran/soulmap-ai/blob/main/docs/integrations/README.md#poe-bot)
+- [Claude.ai setup](Import-SoulMap-AI-into-Claude.ai)
+
+The platform links point to the canonical integration guide in the source repository.
+
+---
+
 ## How SoulMap Approaches Reflection
 
 SoulMap aims to help people:

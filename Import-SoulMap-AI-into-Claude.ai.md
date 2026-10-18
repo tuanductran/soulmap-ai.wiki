@@ -27,7 +27,7 @@ If the upload dialog requires a `.zip` extension, follow the instructions in the
 
 1. Download `soulmap-ai.zip`.
 2. Extract the archive.
-3. Upload `SKILL.md`, `AGENTS.md`, and the relevant Markdown files under `skills/` to your Project knowledge.
+3. Upload `SKILL.md`, `SOULMAP.md`, and the relevant Markdown files under `skills/` to your Project knowledge.
 
 ## 3. Verify the Import
 

@@ -6,6 +6,8 @@ Open the official [SoulMap AI Releases](https://github.com/tuanductran/soulmap-a
 
 The release artifact is prebuilt. You do not need to clone the repository or run build commands.
 
+This guide covers uploading files to an individual conversation. That does not create a Custom GPT or configure its knowledge. For Custom GPT setup, follow the canonical [ChatGPT integration instructions](https://github.com/tuanductran/soulmap-ai/blob/main/docs/integrations/README.md#chatgpt-custom-gpt).
+
 ## 2. Upload the ZIP to ChatGPT
 
 1. Open [ChatGPT](https://chatgpt.com/).
