@@ -1,4 +1,4 @@
-## SoulMap AI
+# SoulMap AI
 
 *A reflective companion, not a guru.*
 
