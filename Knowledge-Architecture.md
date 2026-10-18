@@ -1,4 +1,6 @@
-# Purpose
+# Knowledge Architecture
+
+## Purpose
 
 SoulMap AI uses a Markdown-first knowledge architecture. Markdown files define the canonical reflective knowledge, while Python provides the runtime mechanisms that load, normalize, route, validate, and enforce it.
 
