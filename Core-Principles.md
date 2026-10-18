@@ -1,4 +1,6 @@
-# Overview
+# Core Principles
+
+## Overview
 
 SoulMap AI is a reflective inner companion designed to help people hear
 themselves more clearly.
