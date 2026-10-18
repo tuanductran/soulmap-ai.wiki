@@ -1,5 +1,3 @@
----
-
 **SoulMap AI** — A reflective companion, not a guru.
 
 [Repository](https://github.com/tuanductran/soulmap-ai) · [Releases](https://github.com/tuanductran/soulmap-ai/releases) · [Documentation](https://github.com/tuanductran/soulmap-ai/tree/main/docs)
